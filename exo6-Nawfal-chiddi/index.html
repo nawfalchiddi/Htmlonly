@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- this the header -->
+    <header>
+      <!-- the first section of header -->
+      <section>
+        <!-- the first text -->
+        <h1>My website</h1>
+        <!-- this is the tag ul -->
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="">About</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">Profile</a></li>
+        </ul>
+        <!-- the end of the section -->
+      </section>
+      <!-- the end of the header -->
+    </header>
+    <!-- the main -->
+    <main>
+      <!-- the first section of main -->
+      <section>
+        <h1>Introduction</h1>
+        <p>this my personal age</p>
+        <!-- the img -->
+        <img
+          width="200"
+          height="200"
+          src="https://cdn-icons-png.flaticon.com/256/4481/4481301.png"
+          alt=""
+        /><br />
+        <!-- the audio -->
+        <audio controls>
+          <source
+            src="audio/freesound_community-54321-35890.mp3"
+            type="audio/ogg"
+          />
+        </audio>
+        <!-- the end of the first section of main -->
+      </section>
+      <!-- the second section -->
+      <section>
+        <!-- youtube video -->
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/Ri6GOIf8zwQ?si=jNnSL7yZhTULjjkx"
+          title="YouTube video player"
+          frameborder="0"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe><br>
+        <!--the video  -->
+        <video width="350" height="300" src="video/Duck Sound ( Quack ).mp4" controls></video>
+      </section>
+
+      <section>
+        <h1>location</h1>
+        <p>here is my location</p>
+        <!-- the location -->
+        <iframe
+          width="320"
+          height="250"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6944536.185077165!2d-7.151347749999999!3d31.800834649999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0b88619651c58d%3A0xd9d39381c42cffc3!2sMaroc!5e0!3m2!1sfr!2sma!4v1776784575436!5m2!1sfr!2sma"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </section>
+      <!-- this is form which contain the rest for specific reasons -->
+      <form>
+        <!-- the first secion in form -->
+        <section>
+          <!-- the first line or text in form -->
+          <h1>Registration Form</h1>
+          <!-- first field and there is more -->
+          <fieldset>
+            <!-- fieldset contains by the way -->
+            <legend>Personal information</legend>
+            <label for="">Full Name: </label>
+            <input type="text" name="" id="" /><br /><br />
+            <label for="">Email: </label>
+            <input type="Email" /><br /><br />
+            <label for="password">Password: </label>
+            <input type="password" /><br /><br />
+            <label for="age">Age: </label>
+            <input type="number" name="" id="" /><br /><br />
+            <label for="birth">Date of birth: </label>
+            <input type="date" name="" id="" />
+          </fieldset>
+          <!-- the fieldset of gender -->
+          <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" name="Gender" id="Gender" />
+            <label for="Male" name="Gender">Male: </label>
+            <input type="radio" id="Gender" name="Gender" />
+            <label for="Female" name="Gender">Female</label>
+            <input type="radio" name="Gender" />
+            <label for="">Animals</label>
+            <!-- the fieldset of Skills -->
+          </fieldset>
+          <fieldset>
+            <legend>Skills</legend>
+            <input type="checkbox" />
+            <label for="">HTML</label>
+            <input type="checkbox" />
+            <label for="">CSS</label>
+            <input type="checkbox" name="" id="" />
+            <label for="">JAVASCRIPT</label>
+            <input type="checkbox" name="" id="" />
+            <label for="">React</label>
+          </fieldset>
+          <!-- fieldset of country -->
+          <fieldset>
+            <legend>Country</legend>
+            <select name="" id="">
+              <option value="Morocco">Morocco</option>
+              <option value="Algeria">Algeria</option>
+              <option value="Tunisia">Tunisia</option>
+            </select>
+          </fieldset>
+          <!-- fieldset of preferences -->
+          <fieldset>
+            <!-- the first text which existe exactly on the border -->
+            <legend>Preferences</legend>
+            <label for="">receive notifications:</label>
+            <input type="radio" name="opt" id="opt" />
+            <label for="">yes</label>
+            <input type="radio" name="opt" id="opt" />
+            <label for="">no</label><br /><br />
+            <label for="">Level: </label>
+            <!-- this how to create the selection part -->
+            <select name="" id="">
+              <option value="beginner">Beginner</option>
+              <option value="proftionnel">profetionnel</option>
+            </select>
+          </fieldset>
+          <!-- fieldset of Message -->
+          <fieldset>
+            <legend>Message</legend>
+            <textarea name="" id=""></textarea>
+          </fieldset>
+          <!-- uplaud section -->
+          <fieldset>
+            <legend>Upload</legend>
+            <input type="file" />
+          </fieldset>
+          <!-- 2 inputs for submit and reset -->
+          <input type="submit" value="Submit" />
+          <input type="reset" value="Reset" />
+        </section>
+        <!-- the end of the tag form -->
+      </form>
+      <!-- the end of the tag main -->
+    </main>
+    <!-- the beginnig of the tag footer -->
+    <footer>
+      <!-- this how to add the copyright symbole -->
+      <p>&copy;2026 My Website</p>
+      <!-- two links of two websites -->
+      <a href="https://github.com/">Gethub</a> |
+      <a href="https://fr.linkedin.com/">linkden</a> <a href=""></a>
+      <!-- the end of the tag footer -->
+    </footer>
+    <!-- the end of body -->
+  </body>
+</html>
